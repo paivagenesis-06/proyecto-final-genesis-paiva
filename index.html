@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Metaetiquetas para SEO -->
+<meta name="description" content="Nativa Rizada - Productos originales importados de Brasil para el cuidado del cabello rizado en Venezuela.">
+<meta name="keywords" content="cabello rizado, productos brasil, salon line, lola cosmetics, rizos, venezuela">
+<title>Nativa Rizada | Productos de Brasil para cabello rizado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="inicio">
+<div class="logo">
+<h1>Nativa Rizada</h1>
+<p>Celebramos tus raíces</p>
+</div>
+
+<nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#productos">Productos</a></li>
+<li><a href="#reseñas">Reseñas</a></li>
+<li><a href="#carrito">Carrito (<span id="contador-carrito">0</span>)</a></li>
+<li><a href="#ubicacion">Ubicación</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<!-- SECCIÓN PRODUCTOS - Cargados dinámicamente con Fetch y organizados con Flexbox -->
+<section id="productos" class="seccion-productos">
+<h2>Nuestros Productos de Brasil</h2>
+<p class="subtitulo-productos">Marcas 100% originales importadas para la salud de tus rizos</p>
+
+<div id="contenedor-productos" class="contenedor-flex-productos">
+<!-- Aquí JavaScript insertará las tarjetas de productos -->
+</div>
+</section>
+
+<!-- SECCIÓN CARRITO DE COMPRAS -->
+<section id="carrito" class="seccion-carrito">
+<h2>Tu Carrito de Compras</h2>
+<div id="lista-carrito" class="lista-carrito">
+<p>Tu carrito está vacío.</p>
+</div>
+<div class="resumen-carrito">
+<p><strong>Total a pagar: $<span id="total-carrito">0</span></strong></p>
+<div class="botones-carrito">
+<button type="button" id="btn-vaciar" class="btn-secundario">Vaciar Carrito</button>
+<button type="button" id="btn-comprar">Finalizar Compra</button>
+</div>
+</div>
+</section>
+
+<!-- SECCIÓN RESEÑAS - Organizada con CSS Grid -->
+<section id="reseñas" class="seccion-reseñas">
+<h2>Lo que dicen nuestras clientas</h2>
+<div class="contenedor-grid-reseñas">
+<article class="tarjeta-reseña">
+<p>"Los productos de Salon Line cambiaron mis rizos por completo. Súper hidratados y sin frizz."</p>
+<h4>- María Fernanda</h4>
+</article>
+<article class="tarjeta-reseña">
+<p>"Excelente atención y entrega puntual en Orinokia Mall. El kit de Lola Cosmetics es lo máximo."</p>
+<h4>- Camila Rojas</h4>
+</article>
+<article class="tarjeta-reseña">
+<p>"Me encantó el cronograma capilar, mis rizos recuperaron su forma desde la primera aplicación."</p>
+<h4>- Valeria Gómez</h4>
+</article>
+</div>
+</section>
+
+<!-- SECCIÓN UBICACIÓN - Orinokia Mall -->
+<section id="ubicacion" class="seccion-mapa">
+<h2>Punto de Entrega y Ubicación</h2>
+<p>Realizamos entregas personales en <strong>Orinokia Mall</strong> y envíos a nivel nacional.</p>
+
+<div class="mapa-contenedor">
+<iframe
+title="Mapa de ubicación Centro Comercial Orinokia Mall"
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3947.8837134262176!2d-62.75685832520625!3d8.26451679176974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x888433364f3d1b9d%3A0xb3a82c81ad124618!2sCentro%20Comercial%20Orinokia%20Mall!5e0!3m2!1ses!2sve!4v1710000000000!5m2!1ses!2sve"
+width="100%"
+height="320"
+style="border:0;"
+allowfullscreen=""
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+</div>
+</section>
+
+<!-- SECCIÓN CONTACTO - Formulario de Contacto con Formspree -->
+<section id="contacto" class="seccion-contacto">
+<h2>Contáctanos</h2>
+<p>¿Tienes dudas sobre tu tipo de rizo o qué producto elegir? Déjanos tu mensaje:</p>
+
+<!-- Recuerda colocar tu enlace real de Formspree en action -->
+<form id="formulario-contacto" action="https://formspree.io/f/maejnvge" method="POST" class="formulario-contacto" novalidate>
+<div class="campo">
+<label for="nombre">Nombre:</label>
+<input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+</div>
+
+<div class="campo">
+<label for="email">Correo Electrónico:</label>
+<input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+</div>
+
+<div class="campo">
+<label for="mensaje">Mensaje:</label>
+<textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta aquí..." required></textarea>
+</div>
+
+<p id="mensaje-error" class="mensaje-error"></p>
+
+<button type="submit">Enviar Mensaje</button>
+</form>
+</section>
+</main>
+
+<!-- FOOTER: Pie de página semántico -->
+<footer>
+<p>Nativa Rizada - Productos de Brasil</p>
+<p>Especialistas en Cabello Rizado | Envíos por MRW a toda Venezuela</p>
+</footer>
+
+<!-- Enlace al archivo JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>

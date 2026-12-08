@@ -1,0 +1,44 @@
+[
+{
+"id": 1,
+"nombre": "Salon Line",
+"descripcion": "Tratamientos nutritivos y cremas de peinar para máxima definición.",
+"precio": 15,
+"imagen": "img/salon-line.jpg"
+},
+{
+"id": 2,
+"nombre": "Lola Cosmetics",
+"descripcion": "Fórmulas veganas e hidratantes libres de sulfatos y parabenos.",
+"precio": 22,
+"imagen": "img/Lola-cosmetics-kit.jpg"
+},
+{
+"id": 3,
+"nombre": "Geles y Gelatinas",
+"descripcion": "Fijación suave a fuerte sin resecar ni dejar residuos blancos.",
+"precio": 12,
+"imagen": "img/gel-definidor.jpg"
+},
+{
+"id": 4,
+"nombre": "Óleos y Serums",
+"descripcion": "Aceites ligeros para sellar las puntas y romper la dureza del gel.",
+"precio": 14,
+"imagen": "img/oleo-serum.jpg"
+},
+{
+"id": 5,
+"nombre": "Cronograma Capilar",
+"descripcion": "Kit de hidratación, nutrición y reconstrucción profunda.",
+"precio": 35,
+"imagen": "img/Kit-cronograma-capilar.jpg"
+},
+{
+"id": 6,
+"nombre": "Línea Estilizado Twist",
+"descripcion": "Especial para técnicas de peinado por mechones o peine.",
+"precio": 18,
+"imagen": "img/Twist-definicion-capilar.jpg"
+}
+]
